@@ -1,3 +1,3 @@
-* test1
-* test2
+* [[Home]]
+* [[fucntions]]
 * test3
