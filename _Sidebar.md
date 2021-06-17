@@ -1,3 +1,4 @@
 * [[Home]]
 * [[Reference]]
+  * [[InputPin]]
 * [[Installation]]
