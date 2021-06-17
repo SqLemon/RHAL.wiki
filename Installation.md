@@ -1,0 +1,1 @@
+How to install RHAL in your project
