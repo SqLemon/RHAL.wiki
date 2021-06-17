@@ -1,5 +1,5 @@
 * [[Home]]
 * [[Reference]]
   * [[InputPin]]
-    * [[InputPin_init]]
+    * [init](InputPin_init)
 * [[Installation]]
