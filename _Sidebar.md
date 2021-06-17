@@ -1,3 +1,3 @@
 * [[Home]]
-* [[fucntions]]
-* test3
+* [[Reference]]
+* [[Installation]]
